@@ -38,6 +38,8 @@ a.put-It is used to insert rows into a table
 
 b.delete- it is used to delete a specific row in a table
 
+![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/ICP4/Documentation/data%20manipulation%20command%20put.png)
+
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/ICP4/Documentation/data%20manipulation%20command%20delete.png)
 
 
