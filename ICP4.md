@@ -1,7 +1,9 @@
                                                         **# ICP-4**
 
 **Name: Harish Chandra Jyoshi**
+
 **Class ID: 06**
+
 **Team ID: 04**
 
 Following are the Screenshots of Hbase commands
