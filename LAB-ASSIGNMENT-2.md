@@ -1,4 +1,4 @@
-NAME: HARISH CHANDRA JYOSHI
+**NAME: HARISH CHANDRA JYOSHI**
 
 **CLASS ID: 06**
 
@@ -17,8 +17,7 @@ NAME: HARISH CHANDRA JYOSHI
 **TASK 1:**
 
 **OBJECTIVE**
-1.
-**HIVE USECASE**
+1.**HIVE USECASE**
 
 a)Create a Hive Table including Complex Data Types
 
@@ -26,9 +25,9 @@ b)Use built-in functions in your queries
 
 c)Perform   10   intuitive   questions   in   Database
 
-DATASET used: I have used superheroes as my dataset
+**DATASET used:** I have used superheroes as my dataset
 
-Queries:
+**Queries:**
  I have created a hive table for superheroes dataset with array data type for haircolor and eye_color column.
 
  I performed the following queries.
@@ -37,63 +36,63 @@ Queries:
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/table.png)
 
-Query1:
+**Query1:**
 
-Wordcount
+**Wordcount**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/wordcount.png)
 
-Query2:
+**Query2:**
 
-Sum of Weights grouped by Publisher
+**Sum of Weights grouped by Publisher**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/sum%20%20o%20fweigjts%20grouped%20by%20publisher.png)
 
-Query3:
+**Query3:**
 
-A substring of 1 t0 4 characters
+**A substring of 1 t0 4 characters**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/substrinhg.png)
 
-Query4:
+**Query4:**
 
-Pattern Matching
+**Pattern Matching**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/pattern%20matching.png)
 
-Query5:
+**Query5:**
 
-Counting whose height is greater than 165
+**Counting whose height is greater than 165**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/height165.png)
 
-Query6:
+**Query6:**
 
-Counting different types of eye colors and grouping by eye color
+**Counting different types of eye colors and grouping by eye color**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/groupby%20and%20count.png)
 
-Query7:
+**Query7:**
  
-To get distinct Skin colors in the dataset
+**To get distinct Skin colors in the dataset**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/distinct%20skin%20color.png)
 
-Query8:
+**Query8:**
 
-Retrieving average Height in the Dataset
+**Retrieving average Height in the Dataset**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/average%20height.png)
 
-Query9:
+**Query9:**
 
-To get Name and Concatenating Skin color and height
+**To get Name and Concatenating Skin color and height**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/concatenate.png)
 
-Query 10:
+**Query 10:**
 
-Counting Different types of alignment in data set.
+**Counting Different types of alignment in data set.**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/count%20alignment.png)
 
@@ -107,60 +106,60 @@ b.Perform  10  intuitive  questions  in  Dataset .
 
 Dataset used: I have used superheroes as my data set 
 
-Queries:
+**Queries:**
 
 I have performed a various different type of queries. created an instancedir and Solr collection and edited the schema and included various field types.
 
-Generated and cretaed a instace dir
+**Generated and cretaed a instace dir**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/creating%20collection.png)
 
-Edited schema and include field types
+**Edited schema and include field types**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/Solr%20feilds.png)
 
-Uploaded document into solr cloud
+**Uploaded document into solr cloud**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/docmemt%20uploaded%20into%20SOLR.png)
 
 
-Query1:
+**Query1:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/weight%20range.png)
 
-Query2:
+**Query2:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/solr%20q1%20gender%2Cspecific%20coloumns.png)
 
-Query3:
+**Query3:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/proximity.png)
 
-Query4:
+**Query4:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/fuzzy.png)
 
-Query5:
+**Query5:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/facet.png)
 
-Nested_Query1:
+**Nested_Query1:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/And%20nested%20query1.png)
 
-Nested_Query2:
+**Nested_Query2:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/AND%20and%20NOT%20nested%20quey%202.png)
 
-Nested_Query3:
+**Nested_Query3:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/range%2C-%2Cand%20nested%20query3.png)
 
-Nested_query4:
+**Nested_query4:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/OR%20and%20AND%20query4.png)
 
-Nested_query5:
+**Nested_query5:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/And%2Crange%2Cnot%20nested%20query%205.png)
 
