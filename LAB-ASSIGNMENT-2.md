@@ -14,7 +14,7 @@
 
 **UMKC EMAIL ID: vagq2@mail.umkc.edu**
 
-**TASK 1:**
+# **TASK 1:**
 
 **OBJECTIVE**
 1.**HIVE USECASE**
@@ -38,19 +38,19 @@ c)Perform   10   intuitive   questions   in   Database
 
 **Query1:**
 
-**Wordcount**
+**Wordcount:** Counting number of words in the Race column.
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/wordcount.png)
 
 **Query2:**
 
-**Sum of Weights grouped by Publisher**
+**Sum of Weights grouped by Publisher:** Calculating sum of the weights grouped by publisher column.
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/sum%20%20o%20fweigjts%20grouped%20by%20publisher.png)
 
 **Query3:**
 
-**A substring of 1 t0 4 characters**
+**A substring of 1 t0 4 characters:** Generating a substring from the publisher column **(built-in function)**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/substrinhg.png)
 
@@ -74,29 +74,29 @@ c)Perform   10   intuitive   questions   in   Database
 
 **Query7:**
  
-**To get distinct Skin colors in the dataset**
+**To get distinct Skin colors in the superhero dataset**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/distinct%20skin%20color.png)
 
 **Query8:**
 
-**Retrieving average Height in the Dataset**
+**Retrieving average Height in the Dataset** **(Aggregate function)**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/average%20height.png)
 
 **Query9:**
 
-**To get Name and Concatenating Skin color and height**
+**To get Name and Concatenating Skin color and height** **(built-in function)**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/concatenate.png)
 
 **Query 10:**
 
-**Counting Different types of alignment in data set.**
+**Counting Different types of alignment in data set.** **(built-in function)**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Hive/count%20alignment.png)
 
-**TASK 2:**
+# **TASK 2:**
 
 **SOLR USECASE**
 
@@ -123,43 +123,42 @@ I have performed a various different type of queries. created an instancedir and
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/docmemt%20uploaded%20into%20SOLR.png)
 
 
-**Query1:**
+**Query1:** To get the weight between a certain range
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/weight%20range.png)
 
-**Query2:**
+**Query2:** To get a specific column from the dataset
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/solr%20q1%20gender%2Cspecific%20coloumns.png)
 
-**Query3:**
+**Query3:** proximity search which searches for a word within a specific range.
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/proximity.png)
 
-**Query4:**
-
+**Query4:** fuzzy search which searches for a term similar to a specified term.
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/fuzzy.png)
 
-**Query5:**
+**Query5:** Facet search categorizes the documents in the index.
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/facet.png)
 
-**Nested_Query1:**
+**Nested_Query1:** To get alignment and eye_color using **AND** operator
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/And%20nested%20query1.png)
 
-**Nested_Query2:**
+**Nested_Query2:** Using **AND** and **NOT** operator
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/AND%20and%20NOT%20nested%20quey%202.png)
 
-**Nested_Query3:**
+**Nested_Query3:**  Using **range** and **AND** operator
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/range%2C-%2Cand%20nested%20query3.png)
 
-**Nested_query4:**
+**Nested_query4:** Using **OR** and **AND** operator.
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/OR%20and%20AND%20query4.png)
 
-**Nested_query5:**
+**Nested_query5:** using **AND**, **range**, **NOT** operator.
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/lab2/Documentation/Solr/And%2Crange%2Cnot%20nested%20query%205.png)
 
