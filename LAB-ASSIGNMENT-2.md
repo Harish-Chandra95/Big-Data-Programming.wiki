@@ -14,7 +14,7 @@
 
 **UMKC EMAIL ID: vagq2@mail.umkc.edu**
 
-Video link: https://youtu.be/C78Zng8V08s
+**Video link:** https://youtu.be/C78Zng8V08s
 
 # **TASK 1:**
 
