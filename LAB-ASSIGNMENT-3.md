@@ -14,7 +14,7 @@
 
 ## **UMKC EMAIL ID: vagq2@mail.umkc.edu**
 
-## **Video link: **
+## **Video link: ** https://youtu.be/J8h5q_x6trc
 
 ## **TASK 1:Hadoop MapReduce Algorithm**
  
@@ -55,7 +55,7 @@ b) Performing 10 Intutive questions
 
 c) Queries in spark RDD's 
 
-Datasets Used: [here] (https://www.kaggle.com/abecklas/fifa-world-cup/version/5)
+Datasets Used: https://www.kaggle.com/abecklas/fifa-world-cup/version/5
 
 
 
