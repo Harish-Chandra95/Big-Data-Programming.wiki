@@ -14,7 +14,7 @@
 
 ## **UMKC EMAIL ID: vagq2@mail.umkc.edu**
 
-## **Video link: ** https://youtu.be/J8h5q_x6trc
+## **Video link:** https://youtu.be/J8h5q_x6trc
 
 ## **TASK 1:Hadoop MapReduce Algorithm**
  
