@@ -16,7 +16,7 @@
 
 ## **Video link: **
 
-## **TASK 1:** ## **Hadoop MapReduce Algorithm**
+## **TASK 1:Hadoop MapReduce Algorithm**
  
 **Objective:** 
 
@@ -45,7 +45,7 @@ Implementing MapReduce algorithm for finding Facebook common friends and running
    reduce(owner, friend)->friends list
      emit (owner, friend)->friends list
 
-**## Task 2: Spark Data Frames**
+## **Task2: Spark Data Frames**
 
 **Objective:**
 
