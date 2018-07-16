@@ -45,7 +45,7 @@ Implementing MapReduce algorithm for finding Facebook common friends and running
    reduce(owner, friend)->friends list
      emit (owner, friend)->friends list
 
-## **Task2: Spark Data Frames**
+## **TASK 2: Spark Data Frames**
 
 **Objective:**
 
