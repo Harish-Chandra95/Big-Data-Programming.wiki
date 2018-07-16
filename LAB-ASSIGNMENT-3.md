@@ -194,6 +194,8 @@ Refeerences:
 
 3) https://www.tutorialspoint.com/spark_sql/spark_sql_dataframes.htm
 
+4) http://spark.apache.org/docs/latest/sql-programming-guide.html
+
  
 
 
