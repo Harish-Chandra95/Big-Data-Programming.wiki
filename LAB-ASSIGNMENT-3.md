@@ -186,7 +186,7 @@ Query:  val worldcup = sc.textFile("E:\\Worldcups.csv").map(x=>x.split(",")).fil
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/Lab3/Documentation/rdd/most%20goals%20scored%20in%20a%20worldcup(rdd5).png)
 
-Refeerences:
+## **References:**
 
 1) https://www.kaggle.com/abecklas/fifa-world-cup/version/5
 
