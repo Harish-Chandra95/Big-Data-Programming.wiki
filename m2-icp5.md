@@ -34,7 +34,9 @@ Real time streaming is done on the file.
 
 Running a word count program received from a data server listening on a echo server.
 
-First run the socket program and when the port starts listening run the word count program which generates the following output
+First run the socket program and when the port starts listening run the word count program which generates the following output.
+
+![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/m2icp5/Documentation/Screenshot%20(175).png)
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/m2icp5/Documentation/socket.png)
 
