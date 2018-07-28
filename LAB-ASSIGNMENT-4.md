@@ -40,7 +40,7 @@ The Input data is split into 70%-30%
 
 **output for Decision tree Algorithm**
 
-![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/Lab4/Documentation/Output%20Decison%20ytre.png)
+![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/Lab4/Documentation/output%20decison%20tree.png)
 
 **3. Random forest**
 
@@ -54,7 +54,7 @@ The Input data is split into 70%-30%
 
 **Conclusion:**
 
-According to the Results, Random Forest has the highest accuracy of 46% compared to decison tree and naive bayes.
+According to the Results, Decision Tree has the highest accuracy of 51% compared to Random forest and Naive bayes.
 The confusion matrix and precision and recall values are shown for all the algorithms.
 
 ### **Task 2: Spark Streaming**
