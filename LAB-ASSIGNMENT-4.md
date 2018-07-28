@@ -18,6 +18,8 @@
 
 ### **Task 1: Implementing Spark Mlib classification algorithms on a data set.**
 
+DataSet used: https://archive.ics.uci.edu/ml/datasets/Absenteeism+at+work
+
 The input data is split into 70% for training and 30% for testing. Classification is performed based on the columns 'Reason for absence', 'social Drinker', 'Social smoker', 'Body mass Index', 'Absenteeism at work'.
 
 **1.Naive Bayes:**
@@ -65,19 +67,29 @@ In this task, streaming is performed on the Twitter data which is fetched using 
 
 **Output for tweets collection:**
 
-![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/Lab4/Documentation/tweets%20collrected.png)
+![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/Lab4/Documentation/tweets%20collected.png)
 
 **2. Streaming and performing word count on twitter data:**
 
 ![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/Lab4/Documentation/wordcount.png)
 
-**output for Wordcount of twitter data:**
+**output for Wordcount of Twitter data:**
 
-![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/Lab4/Documentation/output%20wc.png)
+![](https://github.com/Harish-Chandra95/Big-Data-Programming/blob/master/Lab4/Documentation/output%20wordcount.png)
 
+References:
 
+1. https://archive.ics.uci.edu/ml/datasets/Absenteeism+at+work
 
+2. https://spark.apache.org/docs/1.5.2/streaming-programming-guide.html
 
+3. https://spark.apache.org/docs/2.1.0/mllib-naive-bayes.html
+
+4. https://spark.apache.org/docs/2.2.0/mllib-decision-tree.html
+
+5.https://github.com/dennyglee/databricks/blob/master/notebooks/Users/denny%40databricks.com/blog%20books/Scalable%20Decision%20Trees%20with%20MLlib.scala
+
+6. https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-weichberger/
 
 
 
