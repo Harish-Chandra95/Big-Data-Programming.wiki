@@ -14,7 +14,7 @@
 
 ## **UMKC EMAIL ID: vagq2@mail.umkc.edu**
 
-## **Video link:**
+## **Video link: https://youtu.be/mGymAaEUWu4**
 
 ### **Task 1: Implementing Spark Mlib classification algorithms on a data set.**
 
